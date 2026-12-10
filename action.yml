@@ -51,4 +51,4 @@ branding:
   color: "orange"
 runs:
   using: "docker"
-  image: 'docker://ghcr.io/shogo82148/actions-cfn-lint:v4.88.1@sha256:2ee85372293da9c9285bc12f4cd65b62a4542c55cfc46dbfc90e11996e9d97cf'
+  image: 'docker://ghcr.io/shogo82148/actions-cfn-lint:v4.89.0@sha256:d48b6b66eb8d20b7602f238600c9b42b6a202eedf7507a995d103a206678b535'
